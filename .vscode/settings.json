@@ -1,0 +1,8 @@
+{
+  "dart.flutterHotReloadOnSave": "all",
+  "editor.formatOnSave": true,
+  "dart.lineLength": 120,
+  "[dart]": {
+    "editor.rulers": [120]
+  }
+}

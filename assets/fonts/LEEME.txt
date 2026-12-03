@@ -1,0 +1,3 @@
+Fuentes de CALLEJERO (guía, sección 4.2): Montserrat, Work Sans, Barlow Condensed y Baloo 2.
+Ejecuta tool\descargar_fuentes.ps1 para descargarlas aquí (archivos .ttf estáticos).
+Si esta carpeta está vacía, la app las descarga en tiempo de ejecución (requiere internet).

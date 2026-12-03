@@ -1,0 +1,8 @@
+Pon aquí el pictograma oficial de Prudencia con el nombre exacto: prudencia.png
+
+- Fuente: archivo oficial de la Secretaría Distrital de Movilidad, con autorización de uso.
+- Formato: PNG con fondo transparente, silueta de un solo color (la app la tiñe).
+- Tamaño: cuadrado, mínimo 192 x 192 px (ideal 512 x 512).
+- Para íconos pequeños funciona mejor la versión de silueta sólida que la de puntos LED.
+
+Sin este archivo la app sigue funcionando con un ícono genérico.
